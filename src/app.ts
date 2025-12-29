@@ -81,3 +81,9 @@ function mainStudent(student: Student): void {
 
 
 mainStudent(student1);
+
+
+let id: null = null;
+let data: undefined;
+
+console.log(id, data);
